@@ -11,7 +11,7 @@
         <h1>💵Smart Expense Tracker</h1>
         <div class="totalaccount" id="totalaccount">
           <h3> Your Balance </h3>
-           <span class="totalbalance" id="totalbalance"> ৳ 0.00</span>
+           <span class="totalbalance" id="totalbalance"> ৳ <span id="main-balance">0.00</span></span>
            <div class="in-excontainer">
             <div class="in-excard"><p>Income</p> <span>+৳0.00</span></div>
             <div class="in-excard"><p>Expense</p> <span>-৳0.00</span></div>
@@ -21,9 +21,9 @@
         <h3>Add New Transaction</h3>
         <input type="text"  id="item" class="add-item" placeholder="Enter item (eg:Biriyani)">
         <input type="number"  id="amount" class="add-item" placeholder="Enter amount (eg:250)">
-        <select name="" id="catergory-input">
-            <option value="income">Salary/Income</option>
-            <option value="expense">Expense</option>
+        <select name="" id="categoryinput">
+            <option value="expense" class="value">Expense</option>
+            <option value="income" class="value">Salary/Income</option>
         </select>
         <button class="addtrans" id="addtrans">+Add Transaction</button>
     </div>
