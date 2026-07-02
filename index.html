@@ -3,10 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Expense</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Digital expense</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="main-container" id="maincontainer">
+        <h1>💵Smart Expense Tracker</h1>
+        <div class="totalaccount" id="totalaccount">
+          <h3> Your Balance </h3>
+           <span class="totalbalance" id="totalbalance"> ৳ 0.00</span>
+           <div class="in-excontainer">
+            <div class="in-excard"><p>Income</p> <span>+৳0.00</span></div>
+            <div class="in-excard"><p>Expense</p> <span>-৳0.00</span></div>
+           </div>
+        </div>
+    <div class="input-container">
+        <h3>Add New Transaction</h3>
+        <input type="text"  id="item" class="add-item" placeholder="Enter item (eg:Biriyani)">
+        <input type="number"  id="amount" class="add-item" placeholder="Enter amount (eg:250)">
+        <select name="" id="catergory-input">
+            <option value="income">Salary/Income</option>
+            <option value="expense">Expense</option>
+        </select>
+        <button class="addtrans" id="addtrans">+Add Transaction</button>
+    </div>
+
+    <div class="history" id="history"><p class="history-txt">Transaction History</p></div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
